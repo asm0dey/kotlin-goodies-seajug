@@ -42,7 +42,7 @@ dependencies {
     testImplementation("io.mockk:mockk:1.14.5")
     
     // Atrium dependency
-    testImplementation("ch.tutteli.atrium:atrium-fluent:1.2.0")
+    testImplementation("ch.tutteli.atrium:atrium-fluent:1.3.0")
 }
 
 kotlin {
